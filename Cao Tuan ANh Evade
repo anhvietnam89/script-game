@@ -42,7 +42,7 @@ end
 
 destroyOldWindUI()
 
-local WINDUI_URL = "https://raw.githubusercontent.com/Yisan886/Aero/refs/heads/main/ui.lua.txt"
+local WINDUI_URL = "https://raw.githubusercontent.com/anhvietnam89/script-game/refs/heads/main/adasd"
 local WINDUI_CACHE = "Aero_ui.lua"
 
 local function buildWindUI(source)
