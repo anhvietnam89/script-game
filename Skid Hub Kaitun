@@ -1,0 +1,106 @@
+repeat task.wait() until game:IsLoaded() and game.Players.LocalPlayer
+
+getgenv().Team = "Pirates"
+getgenv().WhiteScreen = false
+getgenv().LiteFpsBoost = true
+getgenv().FpsCap = 60
+
+getgenv().OneClickSetting = {
+    Enable = true,
+    AutoAddStats = true,
+    TripleQuest = true,
+    RedeemCode = true,
+    FarmItems = true,
+    DisableMeleeSwitcher = false,
+    Melee600Mastery = true,
+    DisableCDK = false,
+    DisableSoulGuitar = false,
+    FarmPole = true,
+    DisableRaceEvolve = false,
+    RollRace = false,
+    FruitEat = false,
+    Sea2KeyHop = true,
+    SwanFruitHop = true,
+    HopIfFoundNearExploiter = false
+}
+
+getgenv().Setting = {
+    OneClick = getgenv().OneClickSetting,
+    Tween = {
+        Speed = 150,
+        Pause = false,
+        TimeNeedPause = 2,
+        TimePause = 0.2
+    },
+    FastAttack = {
+        Enable = true,
+        TimeToAttack = 3,
+        TimeFastAttack = 80,
+        FastAttackIfBoss = false,
+        OnMob = true,
+        OnPlayer = true,
+        OldFastAttack = false
+    },
+    BringMob = {
+        Enable = true,
+        Radius = 250
+    },
+    LocalPlayer = {
+        AutoBuso = true,
+        WaterWalker = true,
+        AutoEnableObservation = false,
+        AutoUseV4 = false,
+        SpeedHack = false,
+        Speed = 90
+    },
+    Shop = {
+        AutoRandomFruit = true,
+        AutoRandomBone = true,
+        AutoBuyBribe = false
+    },
+    Fruit = {
+        AutoStore = true,
+        FruitsToSnipe = {}
+    },
+    SwordSwitcher = {
+        Enable = true,
+        MaxMastery = true
+    },
+    GunSwitcher = {
+        Enable = true,
+        MaxMastery = false
+    },
+    Mastery = {
+        Enable = false,
+        Health = 40,
+        Sword = false,
+        ["Sword/Low"] = false,
+        ["Fruit/Gun"] = false
+    },
+    CDK = { Enable = true },
+    ["Soul Guitar"] = { Enable = true },
+    Bartilo = { Enable = true },
+    ["Race Evolve"] = { Enable = true },
+    SafeMode_GetGoodItem = { Enable = true },
+    AcceptQuest_Bone_Katakuri = { Enable = true }
+}
+
+getgenv().Config = {
+    Team = getgenv().Team,
+    Configuration = {
+        HopWhenIdle = true,
+        AutoHop = true,
+        AutoHopDelay = 3600,
+        FpsBoost = getgenv().LiteFpsBoost,
+        blackscreen = getgenv().WhiteScreen
+    },
+    Items = {
+        AutoFullyMelees = true,
+        Saber = true,
+        CursedDualKatana = true,
+        SoulGuitar = true,
+        RaceV2 = true
+    }
+}
+
+loadstring(game:HttpGet("https://vxezestudio.online/api/scripts/script_0AVx1CFPXuSku/stream/init"))()
